@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="utf-8">
+  <title>Dashboard - SFU</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <div class="header">
+      <div class="title">SFU — Dashboard</div>
+      <div>
+        <a href="index.html">Sair</a>
+      </div>
+    </div>
+
+    <div class="grid-3">
+      <div class="card" id="card-saldo"><strong>Carregando...</strong></div>
+      <div class="card" id="card-faturas"><strong>Carregando...</strong></div>
+      <div class="card" id="card-bolsas"><strong>Carregando...</strong></div>
+    </div>
+
+    <div style="display:flex; gap:10px; flex-wrap:wrap;">
+      <button onclick="location.href='faturas.html'">Faturas</button>
+      <button onclick="location.href='pagamentos.html'">Pagamentos</button>
+      <button onclick="location.href='comprovantes.html'">Comprovantes</button>
+      <button onclick="location.href='bolsas.html'">Bolsas</button>
+      <button onclick="location.href='relatorios.html'">Relatórios</button>
+      <button onclick="location.href='integracao.html'">Integrações</button>
+      <button onclick="location.href='admin.html'">Admin</button>
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>

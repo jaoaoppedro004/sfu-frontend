@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="utf-8">
+  <title>Pagamentos - SFU</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <div class="header"><div class="title">Pagamentos</div><div><a href="dashboard.html">Voltar</a></div></div>
+
+    <div class="card">
+      <strong>PIX</strong>
+      <div>Chave exemplo: 00000000-0000-0000-0000-000000000000</div>
+      <div style="margin-top:8px;"><button onclick="alert('Chave copiada (simulado)')">Copiar chave</button></div>
+    </div>
+
+    <div class="card">
+      <strong>Boleto</strong>
+      <div>Gerar boleto para fatura</div>
+      <div style="margin-top:8px;"><button onclick="gerarBoletoExemplo()">Gerar Boleto</button></div>
+    </div>
+
+    <div class="card">
+      <strong>Cartão</strong>
+      <div>Pagamento com cartão (simulado)</div>
+      <div style="margin-top:8px;"><button onclick="alert('Pagamento por cartão simulado')">Pagar com Cartão</button></div>
+    </div>
+
+    <div style="margin-top:12px;">
+      <button onclick="location.href='dashboard.html'">Voltar</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
